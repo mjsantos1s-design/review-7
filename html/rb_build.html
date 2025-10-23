@@ -48,22 +48,27 @@
 
             <div>
                <label for="quantityBox control">Quantity</label>
-               <input name="pizzaQuantity" id="quantityBox" type="" step="1" value="1" min="1" max="10" />
+               <input name="pizzaQuantity" id="quantityBox" type="number" step="1" value="1" min="1" max="10" />
             </div>
 
             <div>
+            <Label></Label>
             <img src="../png/rb_sizes.png" alt="">
+            </div>
+
+            <div>
             <label for="sizeBox control">Pizza Size</label>
-            <input type="range" id="sizebox" name="pizzaSize" min="10" max="16" step="2" value="14" />
+            <input type="range" style="width: 240px;" id="sizebox" name="pizzaSize" min="10" max="16" step="2" value="14" />
             </div>
 
             <div>
                <label for="custBox">Pizza Crust</label>
-               <select name="pizzaCrust" id="crustBox" size="1">
+               <select name="pizzaCrust" id="crustBox">
                   <option value="Thin">Thin</option>
                   <option value="Thick">Thick</option>
                   <option value="Stuffed">Stuffed</option>
                   <option value="Pan">Pan</option>
+               </select>
             </div>
 
             <div>
@@ -77,18 +82,76 @@
                <legend>Meat Toppings</legend>
 
                <div>
-                  <label for="">Location</label><img src="../png/rb_full.png" alt="full"><img src="../png/rb_left.png" alt="left"><img src="../png/rb_right.png" alt="right"><img src="../png/rb_none.png" alt="none">
+                  <label for="">Location</label>
+                  <img src="../png/rb_full.png" alt="full">
+                  <img src="../png/rb_left.png" alt="left">
+                  <img src="../png/rb_right.png" alt="right">
+                  <img src="../png/rb_none.png" alt="none">
                </div>
 
                <div>
-                  <label>Pepperoni</label>
-                  <option value="full" type="radio" id="Pepperoni"></option>
-                  <option value="left" type="radio" id="Pepperoni"></option>
-                  <option value="right" type="radio" id="Pepperoni"></option>
-                  <option value="none" type="radio" id="Pepperoni" selected ></option>
-                  </select>
+                  <label for="">Pepperoni</label>
+                  <input value="full" type="radio" id="Pepperoni"/>
+                  <input value="left" type="radio" id="Pepperoni"/>
+                  <input value="right" type="radio" id="Pepperoni"/>
+                  <input value="none" selected type="radio" id="Pepperoni" />
                </div>
+
+               <div>
+                  <label for="">Ham</label>
+               </div>
+
+               <div>
+                  <label for="">Pork</label>
+               </div>
+
+               <div>
+                  <label for="">Sausage</label>
+               </div>
+
+               <div>
+                  <label for="">Chicken</label>
+               </div>
+            
             </fieldset>
+
+            <fieldset>
+               <legend>Vegetable Toppings</legend>
+
+               <div>
+                  <label for="">Location</label>
+                  <img src="../png/rb_full.png" alt="full">
+                  <img src="../png/rb_left.png" alt="left">
+                  <img src="../png/rb_right.png" alt="right">
+                  <img src="../png/rb_none.png" alt="none">
+               </div>
+
+               <div>
+                  <label for="">Muchrooms</label>
+               </div>
+
+               <div>
+                  <label for="">Peppers</label>
+               </div>
+
+               <div>
+                  <label for="">Onions</label>
+               </div>
+
+               <div>
+                  <label for="">Tomatoes</label>
+               </div>
+
+               <div>
+                  <label for="">Jalapenos</label>
+               </div>
+
+            </fieldset>
+
+               <div>
+                  <input type="submit" value="Add to your Order" />
+               </div>
+
          </form>
          
    </section>
